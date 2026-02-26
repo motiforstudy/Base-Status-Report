@@ -1,5 +1,0 @@
-ECHO is on.
-Title: 
-Water: 40 
-Fuel: 15 
-Ammo: 120 
